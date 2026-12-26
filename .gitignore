@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Netlify local state
+.netlify/
+
+# Build output & caches
+dist/
+*.tsbuildinfo
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
